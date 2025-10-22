@@ -1,0 +1,8 @@
+com\malek\demographie\repos\DemographieRepository.class
+com\malek\demographie\entities\Demographie.class
+com\malek\demographie\restControllers\DemographieController.class
+com\malek\demographie\DemographieMicroserviceApplication.class
+com\malek\demographie\service\DemographieService.class
+com\malek\demographie\entities\Demographie$DemographieBuilder.class
+com\malek\demographie\service\DemographieServiceImpl.class
+com\malek\demographie\dto\DemographieDto.class
